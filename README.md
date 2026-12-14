@@ -1,12 +1,8 @@
 # Project Archive
 
-This repository contains archived project files that are too large for GitHub.
+A clone contains this README and [`.gitignore`](.gitignore). Restoring a project
+requires a separate copy of its archive.
 
-## Files
+Git ignores untracked files matching `*.zip` regardless of file size.
 
-The following files are stored locally and ignored by git:
-- *.zip (Large archive files)
-
-## Note
-
-Large files (>100MB) should be stored using Git LFS or alternative storage solutions.
+Run `git check-ignore -v -- example.zip` to see which rule applies to a file.
